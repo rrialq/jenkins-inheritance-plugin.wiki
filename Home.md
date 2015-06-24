@@ -4,6 +4,7 @@ This fork adds the support for the CloudBees folder plugin.
 * Job templates in any folder.
 * Inheritable parameters working.
 * Renaming templates also renaming the reference in projects that use them.
+* The view section: **Jobs that contribute settings to this job**.
 
 **What inheritance menus work**:
 * Configure versions
