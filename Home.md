@@ -8,10 +8,10 @@ This fork adds the support for the CloudBees folder plugin.
 
 **What inheritance menus work**:
 * Configure versions.
-* Show diff between versions.
-* Show parameter derivation.
+* Show Diff between versions.
+* Show Parameter derivation.
+* Show References.
 * Build with specific versions.
-
 
 **What is not working**:
 * When you move a template to another folder, the referenced projects doesn't renames them.
