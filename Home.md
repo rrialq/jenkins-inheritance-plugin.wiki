@@ -1,4 +1,4 @@
-I have forked this project and now I have in my master a version that adds support for folders.
+This fork adds the support for the CloudBees folder plugin.
 
 **What is working**:
 * Job templates in any folder.
