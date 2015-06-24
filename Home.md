@@ -7,7 +7,8 @@ This fork adds the support for the CloudBees folder plugin.
 * The view section: **Jobs that contribute settings to this job**.
 
 **What inheritance menus work**:
-* Configure versions
+* Configure versions.
+* Show diff between versions.
 * Show parameter derivation.
 * Build with specific versions.
 
