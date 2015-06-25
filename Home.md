@@ -21,6 +21,7 @@ This fork adds the support for the CloudBees folder plugin.
 **What is not tested or not fixed (or both)**:
 * Compound creation.
 * Another features?
+* Upgrading from previous version (it is not yet the time).
 
 It was not tested fully, and it is not a final work.
 
