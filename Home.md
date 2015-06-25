@@ -1,4 +1,4 @@
-This fork adds the support for the CloudBees folder plugin.
+This fork adds the support for the CloudBees folder plugin at branch **basicFolderSupport**.
 
 **What is working**:
 * Job templates in any folder.
@@ -16,7 +16,7 @@ This fork adds the support for the CloudBees folder plugin.
 
 **What is not working**:
 * Renaming templates also should renaming the reference in projects that use them, but when you shutdown Jenkins, the reference keeps the old name.
-* When you move a template to another folder, the references aren't relocated.
+* Move (move templates to another folder works, but same problem as renaming!!! Code is at branch **movedToSupport**).
 
 **What is not tested or not fixed (or both)**:
 * Compound creation.
