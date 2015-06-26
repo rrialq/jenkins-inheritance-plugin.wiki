@@ -23,6 +23,4 @@ This fork adds the support for the CloudBees folder plugin at branch **basicFold
 * Another features?
 * Upgrading from previous version (it is not yet the time).
 
-It was not tested fully, and it is not a final work.
-
-Use at your own risk.
+It was not tested fully, and it is not a final work. It has bugs, and it does not support fully the CloudBees Folder Plugin. Use at your own risk.
