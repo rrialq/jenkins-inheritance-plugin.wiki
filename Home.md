@@ -8,6 +8,7 @@ This fork adds the support for the CloudBees folder plugin at branch **basicFold
 * **Show Parameter derivation** and **Show References** now shows the full name of the job (to avoid mistakes when the name of two jobs is the same, but not paths).
 
 **What inheritance menus work**:
+* Rebuild Last. Now works fine.
 * Configure versions.
 * Show Diff between versions.
 * Build with specific versions.
