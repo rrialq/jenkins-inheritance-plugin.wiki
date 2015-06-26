@@ -1,4 +1,7 @@
 The current branches are used for:
-* basicFolderSupport: The initial support for CloudBees Folder plugin
-* movedToSupport: The support for the Move action.
+
+* **fullyFolderSupport**: The current development branch, with all patches and more recent features.
+* **movedToSupport**: The support for the Move action.
+* **basicFolderSupport**: The initial support for CloudBees Folder plugin
+
 
