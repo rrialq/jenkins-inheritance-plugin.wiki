@@ -4,6 +4,8 @@ This fork adds the support for the CloudBees folder plugin at branch **basicFold
 * Job templates in any folder.
 * Inheritable parameters working.
 * The view section: **Jobs that contribute settings to this job**.
+* The Rebuild Last now redirects to the job page.
+* **Show Parameter derivation** and **Show References** now shows the full name of the job (to avoid mistakes when the name of two jobs is the same, but not paths).
 
 **What inheritance menus work**:
 * Configure versions.
