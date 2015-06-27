@@ -1,4 +1,4 @@
-This fork adds the support for the CloudBees folder plugin at branch **basicFolderSupport**.
+This fork adds the support for the CloudBees folder plugin.
 The biggest change is the 1.584 dependency of Jenkins, to support the **Item.movedTo**.
 
 **What is working**:
@@ -25,6 +25,6 @@ The biggest change is the 1.584 dependency of Jenkins, to support the **Item.mov
 **What is not tested or not fixed (or both)**:
 * Compound creation.
 * Another features?
-* Upgrading from previous version (it is not yet the time).
+* Upgrading from previous version.
 
 It was not tested fully,  It has bugs, and it does not fully support  the CloudBees Folder Plugin. Use at your own risk, and read the [wiki](https://github.com/rrialq/jenkins-inheritance-plugin/wiki) to known the current state of this contribution.
