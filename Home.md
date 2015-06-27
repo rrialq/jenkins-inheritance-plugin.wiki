@@ -1,5 +1,5 @@
 This fork adds the support for the CloudBees folder plugin at branch **basicFolderSupport**.
-The biggest change is the 1.584 dependency of Jenkins, to support the event **ItemListener.onLocationChanged**, but maybe we could move to InheritanceProject again.
+The biggest change is the 1.584 dependency of Jenkins, to support the **Item.movedTo**.
 
 **What is working**:
 * Job templates in any folder.
