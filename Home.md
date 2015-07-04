@@ -24,6 +24,7 @@ The biggest change is the 1.584 dependency of Jenkins, to support the **Item.mov
 * Another features?
 * Upgrading from previous version.
 * Views.
+* Update configuration through REST API.
 
 **Some minor fixes**:
 * Fixed the background color in SVG images.
