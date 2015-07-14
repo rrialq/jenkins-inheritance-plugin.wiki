@@ -21,10 +21,10 @@ The biggest change is the 1.584 dependency of Jenkins, to support the **Item.mov
 
 **What is not tested or not fixed (or both)**:
 * Compound creation.
-* Another features?
 * Upgrading the plugin from previous version.
 * Views.
 * Update configuration through REST API.
+* Another features?
 
 **Some minor fixes**:
 * Fixed the background color in SVG images.
