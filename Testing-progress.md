@@ -6,7 +6,7 @@ I am testing the modifications in master with a copy of my jenkins, that contain
 Test             | Notes      | Status
 -----------------|------------|:------:
 **Installing the plugin** | The configuration of the jobs is OK | OK
-**Selecting template in any folder** | Works fine. It detects cyclic dependencies | OK
+**Selecting template in any folder** | It shows all templates in any folder. It detects cyclic dependencies | OK
 **Inheritable parameters** | The parameters are detected, we can selecting them, changing its values | OK
 **Jobs that contribute settings to this job** | It shows the projects that contributes to this and projects that use settings from this project | OK
 **Build**                 |  | OK
