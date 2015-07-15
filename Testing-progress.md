@@ -13,3 +13,7 @@ Test             | Notes      | Status
 **Build**                 |  | OK
 **Build with parameters** |  | OK
 **Rebuild Last**          | Redirects to the job page | OK
+**Show Parameter derivation** | It shows the full name of the job.  | OK
+**Show References** | It shows the full name of the job | OK
+**Renaming template** | It renames the references in other templates. The name of the job is also renamed in multijob phases and trigger related steps. It saves a new version of the template | OK
+**Moving templates** | It renames the references in other templates. The name of the job is also renamed in multijob phases and trigger related steps. It saves a new version of the template | OK
