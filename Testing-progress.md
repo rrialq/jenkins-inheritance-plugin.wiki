@@ -1,5 +1,6 @@
 # Testing progress
-I will write here a little about the testing I am doing.
+I will write here a little about the manual testing tasks I am doing. It is important for me to ensure that the plugin works as expected.
+
 I am testing the modifications in master with a copy of my jenkins, that contains about 200 unique jobs, in many folders, with many subfolders.
 
 # Tests: OK, FAILED or PLANNED
